@@ -1,0 +1,39 @@
+.perfil{
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    background-color: #fafafa;
+    text-align: center;
+    width: 250px;
+    margin: auto;
+
+}
+
+.perfil-foto{
+    border-radius: 50%;
+    width: 50%;
+}
+
+.perfil-nome{
+    font-size: 20px ;
+    margin: 8px 0;
+}
+
+.perfil-descricao{
+    color: #555;
+    font-size: 14px;
+}
+
+.perfil-botao{
+    background-color: black;
+    border-radius: 5px;
+    border: none;
+    font-size: 14px;
+    color: white;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.perfil-botao:hover{
+    background-color: rgb(65, 63, 63);
+}
